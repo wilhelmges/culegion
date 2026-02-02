@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Legión Voluntaria Cubana – Apoyo a Ucrania</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+    :root {
+      --azul: #005bbb;
+      --amarillo: #ffd500;
+      --rojo: #c8102e;
+      --oscuro: #1a1a1a;
+      --gris: #f2f2f2;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--gris);
+      color: var(--oscuro);
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--azul), #003f7d);
+      color: white;
+      padding: 3rem 1.5rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    header svg {
+      position: absolute;
+      top: -40px;
+      right: -40px;
+      opacity: 0.15;
+      width: 200px;
+      height: 200px;
+    }
+
+    h1 {
+      margin: 0 0 0.5rem;
+      font-size: 2rem;
+    }
+
+    h2 {
+      color: var(--azul);
+      margin-top: 2rem;
+    }
+
+    .subtitle {
+      font-size: 1.1rem;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem;
+      background: white;
+    }
+
+    .banderas {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      margin: 1.5rem 0;
+    }
+
+    .bandera {
+      width: 60px;
+      height: 40px;
+      border-radius: 4px;
+      overflow: hidden;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+
+    .cuba {
+      background:
+        linear-gradient(to bottom,
+          #002a8f 0%,
+          #002a8f 20%,
+          white 20%,
+          white 40%,
+          #002a8f 40%,
+          #002a8f 60%,
+          white 60%,
+          white 80%,
+          #002a8f 80%,
+          #002a8f 100%);
+      position: relative;
+    }
+
+    .cuba::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 0;
+      height: 0;
+      border-top: 20px solid transparent;
+      border-bottom: 20px solid transparent;
+      border-left: 35px solid var(--rojo);
+    }
+
+    .ukraine {
+      background: linear-gradient(to bottom, var(--azul) 50%, var(--amarillo) 50%);
+    }
+
+    .bloque {
+      background: #fafafa;
+      border-left: 5px solid var(--azul);
+      padding: 1.2rem;
+      margin: 1.5rem 0;
+    }
+
+    ul {
+      padding-left: 1.2rem;
+    }
+
+    /* ===== FORMULARIO ===== */
+
+    .formulario {
+      max-width: 700px;
+      margin: 3rem auto 0;
+      padding: 2rem 1.5rem;
+      background: #f9f9f9;
+      border-top: 6px solid var(--azul);
+    }
+
+    .formulario h2 {
+      margin-top: 0;
+      text-align: center;
+    }
+
+    .campo {
+      margin-bottom: 1.5rem;
+    }
+
+    label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 0.4rem;
+    }
+
+    input {
+      width: 100%;
+      padding: 0.7rem 0.8rem;
+      font-size: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    input:focus {
+      outline: none;
+      border-color: var(--azul);
+    }
+
+    button {
+      width: 100%;
+      padding: 0.9rem;
+      font-size: 1rem;
+      background: var(--azul);
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #004799;
+    }
+
+    .nota {
+      font-size: 0.9rem;
+      color: #555;
+      margin-top: 1rem;
+      text-align: center;
+    }
+
+    footer {
+      background: #111;
+      color: #ccc;
+      text-align: center;
+      font-size: 0.9rem;
+      padding: 1.5rem;
+      margin-top: 3rem;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <svg viewBox="0 0 100 100" aria-hidden="true">
+    <circle cx="50" cy="50" r="45" stroke="white" stroke-width="6" fill="none" />
+    <line x1="50" y1="10" x2="50" y2="90" stroke="white" stroke-width="4" />
+    <line x1="10" y1="50" x2="90" y2="50" stroke="white" stroke-width="4" />
+  </svg>
+
+  <h1>Legión Voluntaria Cubana</h1>
+  <p class="subtitle">
+    Cubanos que deciden ayudar a Ucrania a defender su pueblo frente a la agresión militar rusa
+  </p>
+
+  <div class="banderas">
+    <div class="bandera cuba" title="Cuba"></div>
+    <div class="bandera ukraine" title="Ucrania"></div>
+  </div>
+</header>
+
+<main>
+
+  <h2>¿Qué es esta iniciativa?</h2>
+  <p>
+    La <strong>Legión Voluntaria Cubana</strong> es una iniciativa formada por cubanos que,
+    de manera <strong>voluntaria y consciente</strong>, desean apoyar a Ucrania
+    en la defensa de su soberanía y de su población civil.
+  </p>
+
+  <div class="bloque">
+    <strong>No es una obligación. No es propaganda.</strong><br />
+    Es una decisión personal basada en valores humanos.
+  </div>
+
+  <h2>¿Quién puede participar?</h2>
+  <ul>
+    <li>Personas mayores de 18 años</li>
+    <li>Ciudadanos cubanos o de origen cubano</li>
+    <li>Participación completamente voluntaria</li>
+  </ul>
+
+  <!-- ===== FORMULARIO ===== -->
+
+  <section class="formulario">
+    <h2>Contacto para voluntarios</h2>
+
+    <form>
+      <div class="campo">
+        <label for="nombre">Nombre completo</label>
+        <input
+          type="text"
+          id="nombre"
+          name="nombre"
+          placeholder="Ejemplo: Juan Carlos Pérez"
+          required
+        />
+      </div>
+
+      <div class="campo">
+        <label for="email">Correo electrónico de contacto</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="ejemplo@correo.com"
+          required
+        />
+      </div>
+
+      <button type="submit">Enviar información</button>
+    </form>
+
+    <p class="nota">
+      Tus datos serán usados únicamente para contacto inicial.<br />
+      No estás obligado a participar.
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  © Legión Voluntaria Cubana · Información · Solidaridad internacional
+</footer>
+
+</body>
+</html>
